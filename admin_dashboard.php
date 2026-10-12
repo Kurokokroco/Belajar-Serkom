@@ -63,6 +63,44 @@ $hasil = mysqli_query($koneksi, $query);
       </div>
     </div>
 
+    <div class="row g-4 mb-4">
+      <div class="col-lg-4">
+        <div class="card border-0 shadow-sm h-100">
+          <div class="card-body d-flex flex-column justify-content-center">
+            <h5 class="card-title mb-3">WhatsApp</h5>
+            <div class="d-flex align-items-center gap-3 mb-3">
+              <div class="rounded-circle bg-success text-white d-flex align-items-center justify-content-center" style="width: 60px; height: 60px;">
+                <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/whatsapp.svg" alt="WhatsApp logo" width="28" height="28" style="filter: brightness(0) invert(1);">
+              </div>
+              <div>
+                <h6 class="mb-1">Hubungi Kami</h6>
+                <p class="text-muted mb-0">+62 812-3456-7890</p>
+              </div>
+            </div>
+            <a href="https://wa.me/6281234567890" class="btn btn-success w-100" target="_blank" rel="noopener noreferrer">Chat via WhatsApp</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-8">
+        <div class="card border-0 shadow-sm h-100">
+          <div class="card-body">
+            <h5 class="card-title mb-3">Lokasi Kami</h5>
+            <div class="ratio ratio-16x9">
+              <iframe
+                src="https://www.google.com/maps?q=Bandung%20Indonesia&output=embed"
+                class="rounded border-0 w-100 h-100"
+                loading="lazy"
+                allowfullscreen
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Peta lokasi">
+              </iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <div class="card">
       <div class="card-body">
         <h5 class="card-title">Daftar Komentar</h5>
